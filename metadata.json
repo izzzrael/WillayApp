@@ -1,0 +1,6 @@
+{
+  "name": "Willay",
+  "description": "Alertas sísmicas inteligentes, reportes ciudadanos y ayuda en emergencias en el Perú.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
